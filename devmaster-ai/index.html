@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DEVMASTER AI — All-Rounder Developer Academy (Phase 1 MVP)" />
+    <!-- Frame lockdown for the JavaScript course sandbox: learner frames may not navigate themselves to external sites (verified in Chrome: without this, a frame can send a request to any host). See docs/SANDBOX_SECURITY.md. -->
+    <meta http-equiv="Content-Security-Policy" content="frame-src 'self' about: blob: data:" />
+    <title>DEVMASTER AI — Developer Academy</title>
+    <script>
+      try { if (localStorage.getItem('dm.theme') === '"light"') document.documentElement.classList.remove('dark'); } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
